@@ -21,7 +21,13 @@ Estudante de Análise e Desenvolvimento de Sistemas (formatura prevista para dez
 - **Ferramentas e sistemas:** Git, GitHub, Windows, Linux
 - **Infraestrutura:** redes de computadores e suporte técnico
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
+
+### [GradeFlow](https://github.com/Gusttavinz/GradeFlow)
+
+Sistema de gerenciamento acadêmico em C++17 (CLI): configuração dos pesos de três avaliações (soma 10), cadastro, consulta, edição e exclusão de alunos, cálculo de médias ponderadas, classificação em aprovado, recuperação ou reprovado, relatórios e persistência em CSV.
+
+**Conceitos praticados:** classes e métodos, `std::array`, `std::vector`, validação de entradas e leitura/escrita de arquivos.
 
 ### [StockFlow](https://github.com/Gusttavinz/stockflow-cpp)
 
