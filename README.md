@@ -7,7 +7,7 @@ Estudante de Análise e Desenvolvimento de Sistemas (formatura prevista para dez
 ## 👨‍💻 Sobre mim
 
 - 🛠️ **Foco atual:** fundamentos sólidos em C, C++, Python, bancos de dados relacionais, APIs REST e comunicação web.
-- 🎯 **Objetivo:** desenvolver soluções robustas, aplicando boas práticas de versionamento, qualidade de código e organização de projetos.
+- 🎯 **Objetivo:** atuar nas áreas de engenharia de software, engenharia de dados, automação com IA e cibersegurança.
 - 🌱 **Interesses:** engenharia de software, dados, automação com IA e cibersegurança.
 - 🖥️ **Também atuo com:** suporte técnico, infraestrutura e redes.
 - 📍 Sorocaba, SP, Brasil.
