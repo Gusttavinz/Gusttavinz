@@ -1,4 +1,8 @@
-# 👋 Olá, eu sou o Gustavo Luiz
+# Hello World! 👋
+
+**I'm Gustavo Luiz — Welcome to my GitHub profile!**
+
+*ADS student and IT assistant from Sorocaba, Brazil.*
 
 **ADS | Software, Dados e Automação com IA**
 
@@ -7,7 +11,7 @@ Estudante de Análise e Desenvolvimento de Sistemas (formatura prevista para dez
 ## 👨‍💻 Sobre mim
 
 - 🛠️ **Foco atual:** fundamentos sólidos em C, C++, Python, bancos de dados relacionais, APIs REST e comunicação web.
-- 🎯 **Objetivo:** atuar nas áreas de engenharia de software, engenharia de dados, automação com IA e cibersegurança.
+- 🎯 **Objetivo:** atuar nas áreas de desenvolvimento de software, engenharia de dados, automação com IA e cibersegurança.
 - 🌱 **Interesses:** engenharia de software, dados, automação com IA e cibersegurança.
 - 🖥️ **Também atuo com:** suporte técnico, infraestrutura e redes.
 - 📍 Sorocaba, SP, Brasil.
@@ -20,6 +24,13 @@ Estudante de Análise e Desenvolvimento de Sistemas (formatura prevista para dez
 - **Backend e dados:** APIs REST, bancos de dados relacionais
 - **Ferramentas e sistemas:** Git, GitHub, Windows, Linux
 - **Infraestrutura:** redes de computadores e suporte técnico
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gusttavinz&theme=tokyonight" alt="Estatísticas do GitHub de Gusttavinz" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gusttavinz&theme=tokyonight" alt="Linguagens mais usadas por Gusttavinz" />
+</p>
 
 ## 🚀 Projetos em destaque
 
@@ -37,3 +48,4 @@ Sistema de gerenciamento de estoque em C++ (CLI): cadastro de produtos, entrada/
 
 - **LinkedIn:** https://www.linkedin.com/in/gusttavinz
 - **E-mail:** gustavoluizdossantos691@gmail.com
+- **GitHub:** https://github.com/Gusttavinz
