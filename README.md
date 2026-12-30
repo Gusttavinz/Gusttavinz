@@ -1,36 +1,29 @@
 # 👋 Olá, eu sou o Gustavo Luiz
 
-🎓 **Estudante de Análise e Desenvolvimento de Sistemas** na Universidade Anhembi Morumbi.
+**Auxiliar de TI | Estudante de Análise e Desenvolvimento de Sistemas**
 
-💻 Construindo minha trajetória em **Desenvolvimento de Software com foco em Backend**, explorando a criação de APIs, arquitetura de sistemas e a integração entre código, infraestrutura e banco de dados.
+🎓 Estudante de ADS na Universidade Anhembi Morumbi (Sorocaba/SP) — formatura prevista para dez/2028.
+💻 Construindo minha trajetória em desenvolvimento de software, dados e automação, buscando compreender não apenas como escrever código, mas como sistemas funcionam de ponta a ponta.
 
+## 👨‍💻 Sobre mim
 
-### 👨‍💻 Sobre mim
+- 🛠️ **Foco atual:** fundamentos sólidos em C, C++, Python, bancos de dados relacionais, APIs REST e comunicação web.
+- 🎯 **Objetivo:** desenvolver soluções robustas, aplicando boas práticas de versionamento, qualidade de código e organização de projetos.
+- 🌱 **Interesses:** engenharia de software, dados, automação com IA e cibersegurança.
+- 📍 Sorocaba, SP, Brasil.
 
-Sou entusiasta do ecossistema de tecnologia e busco compreender não apenas como escrever código, mas como sistemas se comunicam, são testados e implantados em diferentes ambientes.
+## 🧰 Stack e ferramentas
 
-- 🛠️ **Foco atual:** Fundamentos sólidos em C, C++, Python, bancos de dados relacionais e comunicação Web (HTTP/APIs REST).
-- 🎯 **Objetivo:** Desenvolver soluções backend robustas, aplicando boas práticas de versionamento, qualidade de código (QA) e preparando o terreno para práticas de Cloud e DevOps.
-- 🚀 **Prática:** Transformar teoria em projetos práticos, documentando toda a evolução aqui no GitHub.
+- **Linguagens:** C, C++, Python, SQL
+- **Backend e dados:** APIs REST, bancos de dados relacionais
+- **Ferramentas e sistemas:** Git, GitHub, Windows, Linux, redes de computadores
 
+## 🚀 Projeto em destaque
 
-### 🛠️ Tecnologias e Ferramentas
+### [StockFlow](https://github.com/Gusttavinz/stockflow-cpp)
+Sistema de gerenciamento de estoque em C++ (CLI): cadastro de produtos, entrada/saída de estoque, alerta de estoque baixo e persistência em arquivo.
 
-**Linguagens & Backend**
-- C | C++ | Python | FastAPI
-- Comunicação: HTTP/HTTPS, APIs REST
+## 📫 Contato
 
-**Banco de Dados & Dados**
-- SQL | PostgreSQL / MySQL (Fundamentos) | Modelagem Relacional
-
-**Ferramentas & Infraestrutura (Em evolução)**
-- Git | GitHub | VS Code | Linux | Docker
-
-
-### 📫 Onde me encontrar
-
-- 🔗 **LinkedIn:** [linkedin.com/in/seu-perfil](www.linkedin.com/in/gusttavinz)
-- 💻 **GitHub:** [@Gusttavinz](https://github.com/Gusttavinz)
-
-
-> *Construindo conhecimento, escrevendo código e transformando aprendizado em soluções reais.*
+- LinkedIn: https://www.linkedin.com/in/gusttavinz
+- E-mail: gustavoluizdossantos691@gmail.com
